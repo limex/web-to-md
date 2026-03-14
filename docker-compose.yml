@@ -1,0 +1,6 @@
+services:
+  web-to-md:
+    build: .
+    volumes:
+      # Markdown files are written to ./output on the host
+      - ./output:/app/output

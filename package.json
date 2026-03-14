@@ -1,0 +1,21 @@
+{
+  "name": "web-to-markdown",
+  "version": "1.0.0",
+  "description": "Crawl all links on a webpage and convert content to Markdown files",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "run:built": "node dist/index.js"
+  },
+  "dependencies": {
+    "playwright": "1.58.2",
+    "turndown": "^7.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/turndown": "^5.0.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
